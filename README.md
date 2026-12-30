@@ -1,0 +1,1 @@
+# kesif-soygunu-gizlilik-politikasi
